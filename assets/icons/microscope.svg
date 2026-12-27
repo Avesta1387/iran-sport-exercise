@@ -1,0 +1,30 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="24" height="24" fill="#1E1E1E"/>
+<g id="Computers, Devices, Electronics" filter="url(#filter0_d_1_37)">
+<rect x="-300" y="-380" width="880" height="555" rx="24" fill="white"/>
+<g id="vuesax/linear/microscope">
+<g id="vuesax/linear/microscope_2">
+<g id="microscope">
+<g id="Group">
+<path id="Vector" d="M15.0301 10.77L20.6901 6.97998C21.2601 6.59998 21.4101 5.81998 21.0301 5.25998L19.2101 2.54996C18.8301 1.97996 18.0501 1.82996 17.4901 2.20996L11.8301 5.99997L15.0301 10.77Z" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="#292D32"/>
+<path id="Vector_2" d="M7.39624 9.67908L12.1739 6.4792L14.7338 10.3013L9.95614 13.5012L7.39624 9.67908Z" stroke-width="1.50007" stroke-linecap="round" stroke-linejoin="round" stroke="#292D32"/>
+<path id="Vector_3" d="M5.83004 15.9L9.78004 13.26L7.54004 9.91998L3.59004 12.56C3.13004 12.87 3.01004 13.49 3.32004 13.95L4.45004 15.63C4.75004 16.08 5.37004 16.2 5.83004 15.9Z" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="#292D32"/>
+</g>
+<path id="Vector_4" d="M12.0501 12.2L7.56006 22" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="#292D32"/>
+<path id="Vector_5" d="M12 12.2L16.44 22" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="#292D32"/>
+</g>
+</g>
+</g>
+</g>
+<defs>
+<filter id="filter0_d_1_37" x="-348" y="-424" width="976" height="651" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="4"/>
+<feGaussianBlur stdDeviation="24"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.02 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_1_37"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_1_37" result="shape"/>
+</filter>
+</defs>
+</svg>

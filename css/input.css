@@ -1,0 +1,144 @@
+@import "tailwindcss";
+
+@source "../";
+
+@font-face {
+    font-family: 'Vazirmatn';
+    src: url("/assets/fonts/Vazirmatn-Regular.woff2");
+}
+
+@layer components {
+    .text-h1 {
+        @apply text-[22px] font-bold leading-7.5
+    }
+
+    .text-h2 {
+        @apply text-[20px] font-bold leading-7
+    }
+
+    .text-h3 {
+        @apply text-[18px] font-bold leading-6.5
+    }
+
+    .text-h4 {
+        @apply text-base font-bold leading-6
+    }
+
+    .text-h5 {
+        @apply text-[14px] font-bold leading-5
+    }
+
+    .text-h6 {
+        @apply text-[12px] font-bold leading-4
+    }
+
+    .text-body-lg {
+        @apply text-[18px] font-normal leading-6.5
+    }
+
+    .text-body-md {
+        @apply text-[16px] font-normal leading-6
+    }
+
+    .text-body-sm {
+        @apply text-[14px] font-normal leading-5
+    }
+
+    .text-caption-regular {
+        @apply text-[12px] font-normal leading-4.5
+    }
+
+    .text-caption-light {
+        @apply text-[12px] font-light leading-4.5
+    }
+}
+
+@theme {
+
+    --font-vazir: 'Vazirmatn', sans-serif;
+
+    /* NATURAL COLOR */
+    --color-natural-10: #2E353C;
+    --color-natural-9: #363E45;
+    --color-natural-8: #414A53;
+    --color-natural-7: #697480;
+    --color-natural-6: #7E8A97;
+    --color-natural-5: #94A0AE;
+    --color-natural-4: #ABB7C4;
+    --color-natural-3: #C2CEDB;
+    --color-natural-2: #DBE6F2;
+    --color-natural-1: #F4F5F6;
+
+    /* PRIMARY COLOR */
+    --color-primary-10: #5C3700;
+    --color-primary-9: #854F00;
+    --color-primary-8: #AD6700;
+    --color-primary-7: #D68000;
+    --color-primary-6: #FF9800;
+    --color-primary-5: #FFAA2E;
+    --color-primary-4: #FFBD5C;
+    --color-primary-3: #FFCF8A;
+    --color-primary-2: #FFE2B7;
+    --color-primary-1: #FFF4E5;
+
+    /* ACCENT COLOR */
+    --color-accent-10: #0F194F;
+    --color-accent-9: #1C2971;
+    --color-accent-8: #2C3B93;
+    --color-accent-7: #3F51B5;
+    --color-accent-6: #5669D7;
+    --color-accent-5: #7085F9;
+    --color-accent-4: #92A3FF;
+    --color-accent-3: #B2BDFF;
+    --color-accent-2: #D1D8FF;
+    --color-accent-1: #F1F3FF;
+
+    /* ERROR COLOR */
+    --color-error-10: #5C0011;
+    --color-error-9: #820014;
+    --color-error-8: #A8071A;
+    --color-error-7: #CF1322;
+    --color-error-6: #F5222D;
+    --color-error-5: #FF4D4F;
+    --color-error-4: #FF7875;
+    --color-error-3: #FFA39E;
+    --color-error-2: #FFCCC7;
+    --color-error-1: #FFF1F0;
+
+    /* SUCCESS COLOR */
+    --color-success-10: #092B00;
+    --color-success-9: #135200;
+    --color-success-8: #237804;
+    --color-success-7: #389E0D;
+    --color-success-6: #52C41A;
+    --color-success-5: #73D13D;
+    --color-success-4: #95DE64;
+    --color-success-3: #B7EB8F;
+    --color-success-2: #D9F7BE;
+    --color-success-1: #F6FFED;
+
+    /* WARNING COLOR */
+    --color-warning-10: #613400;
+    --color-warning-9: #874D00;
+    --color-warning-8: #AD6800;
+    --color-warning-7: #D48806;
+    --color-warning-6: #FAAD14;
+    --color-warning-5: #FFC53D;
+    --color-warning-4: #FFD666;
+    --color-warning-3: #FFE58F;
+    --color-warning-2: #FFF1B8;
+    --color-warning-1: #FFFBE6;
+
+    /* INFORMATION COLOR */
+    --color-info-10: #002766;
+    --color-info-9: #003A8C;
+    --color-info-8: #0050B3;
+    --color-info-7: #096DD9;
+    --color-info-6: #1890FF;
+    --color-info-5: #40A9FF;
+    --color-info-4: #69C0FF;
+    --color-info-3: #91D5FF;
+    --color-info-2: #BAE7FF;
+    --color-info-1: #E6F7FF;
+
+}

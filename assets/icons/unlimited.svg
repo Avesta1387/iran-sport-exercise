@@ -1,0 +1,24 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="24" height="24" fill="#1E1E1E"/>
+<g id="Support, Like, Question" filter="url(#filter0_d_1_37)">
+<rect x="-172" y="-316" width="880" height="422" rx="24" fill="white"/>
+<g id="vuesax/linear/unlimited">
+<g id="vuesax/linear/unlimited_2">
+<g id="unlimited">
+<path id="Vector" d="M10.18 9.31995C9.35999 8.18995 8.05001 7.44995 6.54001 7.44995C4.03001 7.44995 1.98999 9.48994 1.98999 11.9999C1.98999 14.5099 4.03001 16.5499 6.54001 16.5499C8.23001 16.5499 9.80001 15.66 10.67 14.21L12 11.9999L13.32 9.78992C14.19 8.33992 15.76 7.44995 17.45 7.44995C19.96 7.44995 22 9.48994 22 11.9999C22 14.5099 19.96 16.5499 17.45 16.5499C15.95 16.5499 14.64 15.8099 13.81 14.6799" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="#292D32"/>
+</g>
+</g>
+</g>
+</g>
+<defs>
+<filter id="filter0_d_1_37" x="-220" y="-360" width="976" height="518" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="4"/>
+<feGaussianBlur stdDeviation="24"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.02 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_1_37"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_1_37" result="shape"/>
+</filter>
+</defs>
+</svg>

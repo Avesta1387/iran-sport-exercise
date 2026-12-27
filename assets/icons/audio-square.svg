@@ -1,0 +1,29 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="24" height="24" fill="#1E1E1E"/>
+<g id="Video, Audio, Image" filter="url(#filter0_d_1_37)">
+<rect x="-364" y="-578" width="880" height="756" rx="24" fill="white"/>
+<g id="vuesax/linear/audio-square">
+<g id="vuesax/linear/audio-square_2">
+<g id="audio-square">
+<path id="Vector" d="M22 15V9C22 4 20 2 15 2H9C4 2 2 4 2 9V15C2 20 4 22 9 22H15C20 22 22 20 22 15Z" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="#292D32"/>
+<g id="Group">
+<path id="Vector_2" d="M11.74 15.18C11.74 16.3508 10.7908 17.3 9.62 17.3C8.44915 17.3 7.5 16.3508 7.5 15.18C7.5 14.0091 8.44915 13.06 9.62 13.06C10.7908 13.06 11.74 14.0091 11.74 15.18Z" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="#292D32"/>
+<path id="Vector_3" d="M11.74 15.18V7.77002" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="#292D32"/>
+<path id="Vector_4" d="M13.13 6.77004L15.47 7.55C16.04 7.74 16.5 8.38 16.5 8.98V9.59999C16.5 10.41 15.87 10.86 15.11 10.6L12.77 9.82002C12.2 9.63002 11.74 8.99003 11.74 8.39003V7.77004C11.74 6.97004 12.36 6.51004 13.13 6.77004Z" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="#292D32"/>
+</g>
+</g>
+</g>
+</g>
+</g>
+<defs>
+<filter id="filter0_d_1_37" x="-412" y="-622" width="976" height="852" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="4"/>
+<feGaussianBlur stdDeviation="24"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.02 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_1_37"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_1_37" result="shape"/>
+</filter>
+</defs>
+</svg>

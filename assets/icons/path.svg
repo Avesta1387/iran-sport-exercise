@@ -1,0 +1,29 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="24" height="24" fill="#1E1E1E"/>
+<g id="Design, Tools" filter="url(#filter0_d_1_37)">
+<rect x="-490" y="-254" width="880" height="557" rx="24" fill="white"/>
+<g id="vuesax/linear/path">
+<g id="vuesax/linear/path_2">
+<g id="path" clip-path="url(#clip0_1_37)">
+<path id="Vector" d="M19.79 7.26997L16.76 4.23997C15.61 3.08997 14.04 3.14997 13.27 4.37997L11.58 7.04997L16.98 12.45L19.65 10.76C20.8 10.03 20.87 8.34997 19.79 7.26997Z" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="#292D32"/>
+<path id="Vector_2" d="M11.58 7.05002L7.64999 6.81002C5.45999 6.68002 4.68999 7.35002 4.44999 9.44002L3.46999 17.76C3.25999 19.51 4.52999 20.77 6.26999 20.56L14.59 19.58C16.68 19.33 17.44 18.57 17.22 16.38L16.99 12.45" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="#292D32"/>
+<path id="Vector_3" d="M4.60999 19.42L7.63999 16.38" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="#292D32"/>
+</g>
+</g>
+</g>
+</g>
+<defs>
+<filter id="filter0_d_1_37" x="-538" y="-298" width="976" height="653" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="4"/>
+<feGaussianBlur stdDeviation="24"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.02 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_1_37"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_1_37" result="shape"/>
+</filter>
+<clipPath id="clip0_1_37">
+<rect width="24" height="24" fill="white"/>
+</clipPath>
+</defs>
+</svg>

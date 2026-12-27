@@ -1,0 +1,30 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="24" height="24" fill="#1E1E1E"/>
+<g id="Design, Tools" filter="url(#filter0_d_1_37)">
+<rect x="-234" y="-318" width="880" height="557" rx="24" fill="white"/>
+<g id="vuesax/linear/ruler&#38;pen">
+<g id="vuesax/linear/ruler&#38;pen_2">
+<g id="ruler&#38;pen">
+<path id="Vector" d="M21.47 19V5C21.47 3 20.47 2 18.47 2H14.47C12.47 2 11.47 3 11.47 5V19C11.47 21 12.47 22 14.47 22H18.47C20.47 22 21.47 21 21.47 19Z" stroke-width="1.5" stroke-linecap="round" stroke="#292D32"/>
+<path id="Vector_2" d="M11.47 6H16.47" stroke-width="1.5" stroke-linecap="round" stroke="#292D32"/>
+<path id="Vector_3" d="M11.47 18H15.47" stroke-width="1.5" stroke-linecap="round" stroke="#292D32"/>
+<path id="Vector_4" d="M11.47 13.95L16.47 14" stroke-width="1.5" stroke-linecap="round" stroke="#292D32"/>
+<path id="Vector_5" d="M11.47 10H14.47" stroke-width="1.5" stroke-linecap="round" stroke="#292D32"/>
+<path id="Vector_6" d="M5.49003 2C3.86003 2 2.53003 3.33 2.53003 4.95V17.91C2.53003 18.36 2.72003 19.04 2.95003 19.43L3.77003 20.79C4.71003 22.36 6.26003 22.36 7.20003 20.79L8.02003 19.43C8.25003 19.04 8.44003 18.36 8.44003 17.91V4.95C8.44003 3.33 7.11003 2 5.49003 2Z" stroke-width="1.5" stroke-linecap="round" stroke="#292D32"/>
+<path id="Vector_7" d="M8.44003 7H2.53003" stroke-width="1.5" stroke-linecap="round" stroke="#292D32"/>
+</g>
+</g>
+</g>
+</g>
+<defs>
+<filter id="filter0_d_1_37" x="-282" y="-362" width="976" height="653" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="4"/>
+<feGaussianBlur stdDeviation="24"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.02 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_1_37"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_1_37" result="shape"/>
+</filter>
+</defs>
+</svg>
