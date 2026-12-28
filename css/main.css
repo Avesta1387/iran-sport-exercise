@@ -246,6 +246,9 @@
   .mt-8 {
     margin-top: calc(var(--spacing) * 8);
   }
+  .mt-10 {
+    margin-top: calc(var(--spacing) * 10);
+  }
   .mt-11 {
     margin-top: calc(var(--spacing) * 11);
   }
@@ -287,6 +290,12 @@
   }
   .h-37\.5 {
     height: calc(var(--spacing) * 37.5);
+  }
+  .h-44 {
+    height: calc(var(--spacing) * 44);
+  }
+  .h-44\.25 {
+    height: calc(var(--spacing) * 44.25);
   }
   .h-48 {
     height: calc(var(--spacing) * 48);
@@ -354,11 +363,20 @@
   .w-78 {
     width: calc(var(--spacing) * 78);
   }
+  .w-83 {
+    width: calc(var(--spacing) * 83);
+  }
+  .w-83\.25 {
+    width: calc(var(--spacing) * 83.25);
+  }
   .w-90 {
     width: calc(var(--spacing) * 90);
   }
   .w-90\.75 {
     width: calc(var(--spacing) * 90.75);
+  }
+  .w-106 {
+    width: calc(var(--spacing) * 106);
   }
   .w-107 {
     width: calc(var(--spacing) * 107);
@@ -454,6 +472,10 @@
     border-style: var(--tw-border-style);
     border-width: 1px;
   }
+  .border-b {
+    border-bottom-style: var(--tw-border-style);
+    border-bottom-width: 1px;
+  }
   .border-primary-4 {
     border-color: var(--color-primary-4);
   }
@@ -514,6 +536,9 @@
   .py-2 {
     padding-block: calc(var(--spacing) * 2);
   }
+  .py-5 {
+    padding-block: calc(var(--spacing) * 5);
+  }
   .py-13 {
     padding-block: calc(var(--spacing) * 13);
   }
@@ -534,6 +559,9 @@
   }
   .pr-8 {
     padding-right: calc(var(--spacing) * 8);
+  }
+  .pb-1 {
+    padding-bottom: var(--spacing);
   }
   .pb-4 {
     padding-bottom: calc(var(--spacing) * 4);
