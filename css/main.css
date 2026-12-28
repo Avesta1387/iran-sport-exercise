@@ -19,13 +19,11 @@
     --font-weight-normal: 400;
     --font-weight-medium: 500;
     --font-weight-bold: 700;
-    --font-weight-extrabold: 800;
     --radius-sm: 0.25rem;
     --radius-2xl: 1rem;
     --default-font-family: var(--font-sans);
     --default-mono-font-family: var(--font-mono);
     --color-primary-4: #FFBD5C;
-    --color-info-7: #096DD9;
   }
 }
 @layer base {
@@ -198,9 +196,6 @@
   .right-1\/2 {
     right: calc(1 / 2 * 100%);
   }
-  .bottom-0 {
-    bottom: 0px;
-  }
   .bottom-2 {
     bottom: calc(var(--spacing) * 2);
   }
@@ -209,9 +204,6 @@
   }
   .left-0 {
     left: 0px;
-  }
-  .z-20 {
-    z-index: 20;
   }
   .z-40 {
     z-index: 40;
@@ -240,14 +232,17 @@
   .mt-6 {
     margin-top: calc(var(--spacing) * 6);
   }
+  .mt-8 {
+    margin-top: calc(var(--spacing) * 8);
+  }
   .mt-11 {
     margin-top: calc(var(--spacing) * 11);
   }
   .mt-11\.75 {
     margin-top: calc(var(--spacing) * 11.75);
   }
-  .mt-15 {
-    margin-top: calc(var(--spacing) * 15);
+  .mt-12 {
+    margin-top: calc(var(--spacing) * 12);
   }
   .flex {
     display: flex;
@@ -264,23 +259,17 @@
   .h-2\.5 {
     height: calc(var(--spacing) * 2.5);
   }
-  .h-10 {
-    height: calc(var(--spacing) * 10);
-  }
-  .h-10\.5 {
-    height: calc(var(--spacing) * 10.5);
-  }
   .h-15 {
     height: calc(var(--spacing) * 15);
   }
   .h-15\.75 {
     height: calc(var(--spacing) * 15.75);
   }
+  .h-50 {
+    height: calc(var(--spacing) * 50);
+  }
   .h-135 {
     height: calc(var(--spacing) * 135);
-  }
-  .h-fit {
-    height: fit-content;
   }
   .h-full {
     height: 100%;
@@ -303,14 +292,14 @@
   .w-26\.5 {
     width: calc(var(--spacing) * 26.5);
   }
+  .w-50 {
+    width: calc(var(--spacing) * 50);
+  }
   .w-90 {
     width: calc(var(--spacing) * 90);
   }
   .w-90\.75 {
     width: calc(var(--spacing) * 90.75);
-  }
-  .w-135 {
-    width: calc(var(--spacing) * 135);
   }
   .w-231 {
     width: calc(var(--spacing) * 231);
@@ -326,6 +315,9 @@
   }
   .resize {
     resize: both;
+  }
+  .flex-col {
+    flex-direction: column;
   }
   .items-center {
     align-items: center;
@@ -344,6 +336,15 @@
   }
   .gap-3\.5 {
     gap: calc(var(--spacing) * 3.5);
+  }
+  .gap-4 {
+    gap: calc(var(--spacing) * 4);
+  }
+  .gap-5 {
+    gap: calc(var(--spacing) * 5);
+  }
+  .gap-6 {
+    gap: calc(var(--spacing) * 6);
   }
   .gap-8 {
     gap: calc(var(--spacing) * 8);
@@ -385,14 +386,23 @@
   .px-4 {
     padding-inline: calc(var(--spacing) * 4);
   }
+  .px-15 {
+    padding-inline: calc(var(--spacing) * 15);
+  }
   .py-2 {
     padding-block: calc(var(--spacing) * 2);
+  }
+  .py-13 {
+    padding-block: calc(var(--spacing) * 13);
   }
   .pt-15 {
     padding-top: calc(var(--spacing) * 15);
   }
   .pr-8 {
     padding-right: calc(var(--spacing) * 8);
+  }
+  .text-center {
+    text-align: center;
   }
   .align-bottom {
     vertical-align: bottom;
@@ -420,10 +430,6 @@
     --tw-leading: calc(var(--spacing) * 8.5);
     line-height: calc(var(--spacing) * 8.5);
   }
-  .font-extrabold {
-    --tw-font-weight: var(--font-weight-extrabold);
-    font-weight: var(--font-weight-extrabold);
-  }
   .font-medium {
     --tw-font-weight: var(--font-weight-medium);
     font-weight: var(--font-weight-medium);
@@ -442,6 +448,10 @@
   }
   .opacity-100 {
     opacity: 100%;
+  }
+  .shadow {
+    --tw-shadow: 0 1px 3px 0 var(--tw-shadow-color, rgb(0 0 0 / 0.1)), 0 1px 2px -1px var(--tw-shadow-color, rgb(0 0 0 / 0.1));
+    box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
   }
   .outline {
     outline-style: var(--tw-outline-style);
@@ -552,6 +562,71 @@
   syntax: "*";
   inherits: false;
 }
+@property --tw-shadow {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0 0 #0000;
+}
+@property --tw-shadow-color {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-shadow-alpha {
+  syntax: "<percentage>";
+  inherits: false;
+  initial-value: 100%;
+}
+@property --tw-inset-shadow {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0 0 #0000;
+}
+@property --tw-inset-shadow-color {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-inset-shadow-alpha {
+  syntax: "<percentage>";
+  inherits: false;
+  initial-value: 100%;
+}
+@property --tw-ring-color {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-ring-shadow {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0 0 #0000;
+}
+@property --tw-inset-ring-color {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-inset-ring-shadow {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0 0 #0000;
+}
+@property --tw-ring-inset {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-ring-offset-width {
+  syntax: "<length>";
+  inherits: false;
+  initial-value: 0px;
+}
+@property --tw-ring-offset-color {
+  syntax: "*";
+  inherits: false;
+  initial-value: #fff;
+}
+@property --tw-ring-offset-shadow {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0 0 #0000;
+}
 @property --tw-outline-style {
   syntax: "*";
   inherits: false;
@@ -616,6 +691,20 @@
       --tw-border-style: solid;
       --tw-leading: initial;
       --tw-font-weight: initial;
+      --tw-shadow: 0 0 #0000;
+      --tw-shadow-color: initial;
+      --tw-shadow-alpha: 100%;
+      --tw-inset-shadow: 0 0 #0000;
+      --tw-inset-shadow-color: initial;
+      --tw-inset-shadow-alpha: 100%;
+      --tw-ring-color: initial;
+      --tw-ring-shadow: 0 0 #0000;
+      --tw-inset-ring-color: initial;
+      --tw-inset-ring-shadow: 0 0 #0000;
+      --tw-ring-inset: initial;
+      --tw-ring-offset-width: 0px;
+      --tw-ring-offset-color: #fff;
+      --tw-ring-offset-shadow: 0 0 #0000;
       --tw-outline-style: solid;
       --tw-blur: initial;
       --tw-brightness: initial;
