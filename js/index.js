@@ -4,9 +4,12 @@ const slides = document.getElementsByClassName("my-slides");
 const prevBtn = document.getElementById("prev-btn");
 const nextBtn = document.getElementById("next-btn");
 const sliderDots = document.getElementsByClassName("dots");
-const categoryTabs = document.getElementById("category-tabs");
 const tablinks = document.getElementsByClassName("tablinks");
 const tabContent = document.getElementsByClassName("tabcontent");
+const searchOpenBtn = document.getElementById("search-btn");
+const searchSection = document.getElementById("search-section");
+const closeSearchBtn = document.getElementById("close-search");
+const searchInput = document.getElementById("search-input");
 
 function toggleCategoryMenu() {
   categoryMenu.classList.toggle("hidden");
@@ -88,3 +91,17 @@ function openCategory(evt, category) {
 }
 
 document.getElementById("default-tab").click();
+
+function openSearch(){
+  searchSection.classList.remove("hidden");
+  searchOpenBtn.classList.add("hidden")
+  searchInput.focus()
+}
+
+function closeSearch(){
+  searchSection.classList.add("hidden")
+  searchOpenBtn.classList.remove("hidden")
+}
+
+searchOpenBtn.addEventListener("click",openSearch)
+closeSearchBtn.addEventListener("click",closeSearch)
