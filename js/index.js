@@ -4,6 +4,9 @@ const slides = document.getElementsByClassName("my-slides");
 const prevBtn = document.getElementById("prev-btn");
 const nextBtn = document.getElementById("next-btn");
 const sliderDots = document.getElementsByClassName("dots");
+const categoryTabs = document.getElementById("category-tabs");
+const tablinks = document.getElementsByClassName("tablinks");
+const tabContent = document.getElementsByClassName("tabcontent");
 
 function toggleCategoryMenu() {
   categoryMenu.classList.toggle("hidden");
@@ -26,16 +29,15 @@ function showSlides(n) {
     slides[i].classList.add("hidden");
     slides[i].classList.remove("flex");
   }
-  for (i=0;i<sliderDots.length;i++){
-    sliderDots[i].classList.add("w-2.5","opacity-50")
-    sliderDots[i].classList.remove("opacity-100","w-10")
+  for (i = 0; i < sliderDots.length; i++) {
+    sliderDots[i].classList.add("w-2.5", "opacity-50");
+    sliderDots[i].classList.remove("opacity-100", "w-10");
   }
 
   slides[slideIndex - 1].classList.remove("hidden");
   slides[slideIndex - 1].classList.add("flex");
-  sliderDots[slideIndex-1].classList.remove("w-2.5","opacity-50")
-  sliderDots[slideIndex-1].classList.add("opacity-100","w-10")
-
+  sliderDots[slideIndex - 1].classList.remove("w-2.5", "opacity-50");
+  sliderDots[slideIndex - 1].classList.add("opacity-100", "w-10");
 }
 
 function currentSlide(n) {
@@ -45,12 +47,44 @@ function currentSlide(n) {
 showSlides(slideIndex);
 
 function nextSlide() {
-  showSlides((slideIndex += 1));
+  slideIndex++;
+  showSlides(slideIndex);
 }
 
 function prevSlides() {
-  showSlides((slideIndex -= 1));
+  slideIndex--;
+  showSlides(slideIndex);
 }
 
 nextBtn.addEventListener("click", nextSlide);
 prevBtn.addEventListener("click", prevSlides);
+
+function openCategory(evt, category) {
+  for (let i = 0; i < tabContent.length; i++) {
+    tabContent[i].classList.add("hidden");
+    tabContent[i].classList.remove("grid");
+  }
+
+  for (let i = 0; i < tablinks.length; i++) {
+    tablinks[i].classList.remove(
+      "py-1.25",
+      "px-4",
+      "bg-primary-4",
+      "rounded-lg",
+    );
+    tablinks[i].classList.add("text-natural-5");
+  }
+
+  const selectedCategory = document.getElementById(category);
+  selectedCategory.classList.remove("hidden");
+  selectedCategory.classList.add("grid");
+  evt.currentTarget.classList.remove("text-natural-5");
+  evt.currentTarget.classList.add(
+    "py-1.25",
+    "px-4",
+    "bg-primary-4",
+    "rounded-lg",
+  );
+}
+
+document.getElementById("default-tab").click();
