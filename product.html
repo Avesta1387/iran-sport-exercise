@@ -1068,9 +1068,11 @@
                   <h5 class="text-h5">رنگ ها:</h5>
                   <div class="mt-4 flex items-center gap-2">
                     <div
-                      class="w-7.5 h-7.5 rounded-full bg-white shadow-lg flex items-center justify-center"
+                      id="white"
+                      onclick="selectColor(event,'white')"
+                      class="default-color w-7.5 h-7.5 rounded-full bg-white shadow-lg flex items-center justify-center"
                     >
-                      <div class="">
+                      <div class="color-box">
                         <svg
                           width="10"
                           height="8"
@@ -1089,9 +1091,11 @@
                       </div>
                     </div>
                     <div
+                      id="charcoal"
+                      onclick="selectColor(event,'charcoal')"
                       class="w-7.5 h-7.5 rounded-full bg-natural-9 flex items-center justify-center text-white"
                     >
-                      <div class="hidden">
+                      <div class="color-box hidden">
                         <svg
                           width="10"
                           height="8"
@@ -1110,9 +1114,11 @@
                       </div>
                     </div>
                     <div
+                      id="grey"
+                      onclick="selectColor(event,'grey')"
                       class="w-7.5 h-7.5 rounded-full bg-natural-4 flex items-center justify-center text-white"
                     >
-                      <div class="hidden">
+                      <div class=" color-box hidden">
                         <svg
                           width="10"
                           height="8"
@@ -1138,8 +1144,8 @@
                     <div
                       class="relative p-0.5 flex items-center justify-between w-26.5 bg-natural-1 rounded-lg pr-6"
                     >
-                      <h5 class="text-h5">41</h5>
-                      <div class="py-3 px-1.5 bg-white rounded-lg">
+                      <h5 id="size-selected" class="text-h5"></h5>
+                      <div id="menu-btn" class="py-3 px-1.5 bg-white rounded-lg">
                         <svg
                           width="24"
                           height="24"
@@ -1214,20 +1220,31 @@
                       </div>
 
                       <div
+                        id="menu"
                         class="absolute w-full rounded-lg bg-natural-1 top-15 right-0 p-1 flex-col items-center gap-1 hidden"
                       >
                         <button
-                          class="font-bold bg-natural-2 w-full rounded-lg"
+                          id="default-size"
+                          onclick="selectValue(event,'40')"
+                          class="menu-items font-bold bg-natural-2 w-full rounded-lg"
                         >
                           40
                         </button>
                         <button
-                          class="font-bold bg-natural-2 w-full rounded-lg"
+                          onclick="selectValue(event,'41')"
+                          class="menu-items font-bold bg-natural-2 w-full rounded-lg"
+                        >
+                          41
+                        </button>
+                        <button
+                          onclick="selectValue(event,'42')"
+                          class="menu-items font-bold bg-natural-2 w-full rounded-lg"
                         >
                           42
                         </button>
                         <button
-                          class="font-bold bg-natural-2 w-full rounded-lg"
+                          onclick="selectValue(event,'44')"
+                          class="menu-items font-bold bg-natural-2 w-full rounded-lg"
                         >
                           44
                         </button>
@@ -1260,6 +1277,7 @@
                     </li>
                   </ul>
                   <p
+                    id="show-btn"
                     class="mt-6 text-caption-regular text-accent-6 py-2 px-3 w-fit flex items-center gap-2"
                   >
                     <svg
@@ -3157,5 +3175,8 @@
         تمامی حقوق وب سایت متعلق به علی شفیعی است
       </h4>
     </footer>
+
+
+    <script src="./js/product.js" ></script>
   </body>
 </html>
