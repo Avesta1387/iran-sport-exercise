@@ -23,8 +23,6 @@
     --radius-md: 0.375rem;
     --radius-lg: 0.5rem;
     --radius-2xl: 1rem;
-    --blur-xs: 4px;
-    --blur-md: 12px;
     --default-font-family: var(--font-sans);
     --default-mono-font-family: var(--font-mono);
     --color-natural-9: #363E45;
@@ -40,7 +38,6 @@
     --color-primary-6: #FF9800;
     --color-primary-5: #FFAA2E;
     --color-primary-4: #FFBD5C;
-    --color-accent-8: #2C3B93;
     --color-accent-6: #5669D7;
   }
 }
@@ -334,6 +331,9 @@
   .ml-1 {
     margin-left: var(--spacing);
   }
+  .block {
+    display: block;
+  }
   .flex {
     display: flex;
   }
@@ -399,6 +399,9 @@
   }
   .h-50 {
     height: calc(var(--spacing) * 50);
+  }
+  .h-100 {
+    height: calc(var(--spacing) * 100);
   }
   .h-106 {
     height: calc(var(--spacing) * 106);
@@ -525,6 +528,21 @@
   }
   .w-full {
     width: 100%;
+  }
+  .flex-4 {
+    flex: 4;
+  }
+  .flex-12 {
+    flex: 12;
+  }
+  .flex-shrink {
+    flex-shrink: 1;
+  }
+  .shrink {
+    flex-shrink: 1;
+  }
+  .shrink-1 {
+    flex-shrink: 1;
   }
   .border-collapse {
     border-collapse: collapse;

@@ -926,36 +926,66 @@
         <div class="flex gap-6">
           <!-- IMAGES PRODUCT SECTION -->
           <div class="w-106">
-            <div class="w-full h-106 rounded-2xl overflow-auto">
-              <img
-                src="./assets/img/product-slide1.png"
-                alt="تصویر اصلی محصول"
-                class="w-full h-full"
-              />
-            </div>
-            <div class="flex items-center justify-between w-full">
-              <div class="w-25 h-25 rounded-2xl overflow-hidden">
+            <div class=" w-full">
+              <div class="product-images w-full h-100 rounded-2xl overflow-auto">
+                <img
+                  src="./assets/img/product-slide1.png"
+                  alt="تصویر اصلی محصول"
+                  class="w-full h-full"
+                />
+              </div>
+              <div class="product-images hidden w-full h-100 rounded-2xl overflow-auto">
                 <img
                   src="./assets/img/product-slide-2.png"
                   alt="تصویر دوم محصول"
                   class="w-full h-full"
                 />
               </div>
-              <div class="w-25 h-25 rounded-2xl overflow-hidden">
+              <div class="product-images hidden w-full h-100 rounded-2xl overflow-hidden">
                 <img
                   src="./assets/img/product-slide-3.png"
                   alt="تصویر سوم محصول"
                   class="w-full h-full"
                 />
               </div>
-              <div class="w-25 h-25 rounded-2xl overflow-hidden">
+              <div class="product-images hidden w-full h-100 rounded-2xl overflow-hidden">
                 <img
                   src="./assets/img/product-slide-4.png"
                   alt="تصویر چهارم محصول"
                   class="w-full h-full"
                 />
               </div>
-              <div class="relative w-25 h-25 rounded-2xl overflow-hidden">
+            </div>
+            <div class="flex items-center gap-2">
+              <div onclick="currentSlide(1)" class=" demo hidden w-25 h-25 rounded-2xl overflow-auto">
+                <img
+                  src="./assets/img/product-slide1.png"
+                  alt="تصویر اصلی محصول"
+                  class="w-full h-full"
+                />
+              </div>
+              <div onclick="currentSlide(2)" class=" demo w-25 h-25 rounded-2xl overflow-auto">
+                <img
+                  src="./assets/img/product-slide-2.png"
+                  alt="تصویر دوم محصول"
+                  class="w-full h-full"
+                />
+              </div>
+              <div onclick="currentSlide(3)" class=" demo w-25 h-25 rounded-2xl overflow-hidden">
+                <img
+                  src="./assets/img/product-slide-3.png"
+                  alt="تصویر سوم محصول"
+                  class="w-full h-full"
+                />
+              </div>
+              <div onclick="currentSlide(4)" class=" demo w-25 h-25 rounded-2xl overflow-hidden">
+                <img
+                  src="./assets/img/product-slide-4.png"
+                  alt="تصویر چهارم محصول"
+                  class="w-full h-full"
+                />
+              </div>
+              <div class="relative demo w-25 h-25 rounded-2xl overflow-hidden">
                 <img
                   src="./assets/img/product-slide-5.png"
                   alt="تصویر پنجم محصول"
@@ -1069,7 +1099,7 @@
                   <div class="mt-4 flex items-center gap-2">
                     <div
                       id="white"
-                      onclick="selectColor(event,'white')"
+                      onclick="selectColor(event, 'white')"
                       class="default-color w-7.5 h-7.5 rounded-full bg-white shadow-lg flex items-center justify-center"
                     >
                       <div class="color-box">
@@ -1092,7 +1122,7 @@
                     </div>
                     <div
                       id="charcoal"
-                      onclick="selectColor(event,'charcoal')"
+                      onclick="selectColor(event, 'charcoal')"
                       class="w-7.5 h-7.5 rounded-full bg-natural-9 flex items-center justify-center text-white"
                     >
                       <div class="color-box hidden">
@@ -1115,10 +1145,10 @@
                     </div>
                     <div
                       id="grey"
-                      onclick="selectColor(event,'grey')"
+                      onclick="selectColor(event, 'grey')"
                       class="w-7.5 h-7.5 rounded-full bg-natural-4 flex items-center justify-center text-white"
                     >
-                      <div class=" color-box hidden">
+                      <div class="color-box hidden">
                         <svg
                           width="10"
                           height="8"
@@ -1145,7 +1175,10 @@
                       class="relative p-0.5 flex items-center justify-between w-26.5 bg-natural-1 rounded-lg pr-6"
                     >
                       <h5 id="size-selected" class="text-h5"></h5>
-                      <div id="menu-btn" class="py-3 px-1.5 bg-white rounded-lg">
+                      <div
+                        id="menu-btn"
+                        class="py-3 px-1.5 bg-white rounded-lg"
+                      >
                         <svg
                           width="24"
                           height="24"
@@ -1225,25 +1258,25 @@
                       >
                         <button
                           id="default-size"
-                          onclick="selectValue(event,'40')"
+                          onclick="selectValue(event, '40')"
                           class="menu-items font-bold bg-natural-2 w-full rounded-lg"
                         >
                           40
                         </button>
                         <button
-                          onclick="selectValue(event,'41')"
+                          onclick="selectValue(event, '41')"
                           class="menu-items font-bold bg-natural-2 w-full rounded-lg"
                         >
                           41
                         </button>
                         <button
-                          onclick="selectValue(event,'42')"
+                          onclick="selectValue(event, '42')"
                           class="menu-items font-bold bg-natural-2 w-full rounded-lg"
                         >
                           42
                         </button>
                         <button
-                          onclick="selectValue(event,'44')"
+                          onclick="selectValue(event, '44')"
                           class="menu-items font-bold bg-natural-2 w-full rounded-lg"
                         >
                           44
@@ -1946,8 +1979,8 @@
         </div>
 
         <!-- BENEFITS BAR -->
-        <div class="mt-18 w-full bg-white py-4 px-14 rounded-2xl ">
-          <div class="pt-4 flex items-center gap-30 w-fit mx-auto ">
+        <div class="mt-18 w-full bg-white py-4 px-14 rounded-2xl">
+          <div class="pt-4 flex items-center gap-30 w-fit mx-auto">
             <div class="flex flex-col items-center gap-7.5 w-fit">
               <div class="text-primary-6">
                 <svg
@@ -2391,21 +2424,39 @@
         <div class="mt-18">
           <div class="w-fit pb-3 border-b-[3px] border-primary-4">
             <h2 class="text-h2">نظرات</h2>
-            <p class="text-body-sm mt-2 ">مشتریان درباره ما چه میگویند؟</p>
+            <p class="text-body-sm mt-2">مشتریان درباره ما چه میگویند؟</p>
           </div>
           <div class="mt-22">
-            <div class="py-5.5 px-0.5 bg-white rounded-lg flex items-center gap-4 ">
-              <img src="./assets/img/product-img-1.png" alt="تصویر کاربر" class="w-25 h-25 rounded-full overflow-auto">
+            <div
+              class="py-5.5 px-0.5 bg-white rounded-lg flex items-center gap-4"
+            >
+              <img
+                src="./assets/img/product-img-1.png"
+                alt="تصویر کاربر"
+                class="w-25 h-25 rounded-full overflow-auto"
+              />
               <div class="">
-                <h5 class="text-h5 text-natural-8 ">یگانه احمدی</h5>
-                <p class="text-caption-light text-natural-7 ">کاربر سایت</p>
-                <p class="leading-7 text-natural-7 ">سلام با تشکر از سایت خوب ایران اسپرت خرید این کفش را به همه پیشنهاد می کنم و در یک کلام بگم  بخری بردی </p>
+                <h5 class="text-h5 text-natural-8">یگانه احمدی</h5>
+                <p class="text-caption-light text-natural-7">کاربر سایت</p>
+                <p class="leading-7 text-natural-7">
+                  سلام با تشکر از سایت خوب ایران اسپرت خرید این کفش را به همه
+                  پیشنهاد می کنم و در یک کلام بگم بخری بردی
+                </p>
               </div>
             </div>
           </div>
-          <form class="mt-24 w-full flex items-center gap-6 ">
-            <input type="text" class="text-body-sm text-natural-4 py-4 px-6 bg-white w-full rounded-full " placeholder="نظر خود را درباره این محصول با ما به اشتراک بگزارید" >
-            <button class=" text-body-sm w-50 py-2 rounded-full bg-primary-4 " type="submit" >ارسال نظر </button>
+          <form class="mt-24 w-full flex items-center gap-6">
+            <input
+              type="text"
+              class="text-body-sm text-natural-4 py-4 px-6 bg-white w-full rounded-full"
+              placeholder="نظر خود را درباره این محصول با ما به اشتراک بگزارید"
+            />
+            <button
+              class="text-body-sm w-50 py-2 rounded-full bg-primary-4"
+              type="submit"
+            >
+              ارسال نظر
+            </button>
           </form>
         </div>
       </div>
@@ -3176,7 +3227,6 @@
       </h4>
     </footer>
 
-
-    <script src="./js/product.js" ></script>
+    <script src="./js/product.js"></script>
   </body>
 </html>
