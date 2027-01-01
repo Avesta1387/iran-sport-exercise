@@ -1,0 +1,23 @@
+{% load static %}
+
+<!doctype html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{% block title %}Iran sport{% endblock %}</title>
+    <link href="{% static 'css/main.css' %}" rel="stylesheet" />
+    <link rel="icon" href="{% static 'img/logo.ico' %}" />
+  </head>
+  <body class="bg-natural-1">
+    <!-- HEADER SECTION -->
+    {% include 'includes/header.html' %}
+
+   {% block content %}
+   {% endblock %}
+   {% include 'includes/footer.html' %}
+
+    <!-- JS FILES -->
+    {% block extra_js %}{% endblock %}
+  </body>
+</html>
