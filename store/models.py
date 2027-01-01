@@ -64,3 +64,21 @@ class Features(models.Model):
                 name="unique_product_feature"
             )
         ]
+
+class ProductImage(models.Model):
+    product=models.ForeignKey(
+        Product,
+        on_delete=models.CASCADE,
+        related_name='images'
+    )
+
+    image=models.ImageField(upload_to='products/',default='default.png')
+
+    is_main=models.BooleanField(default=False)
+
+    order=models.PositiveIntegerField(default=0)
+
+    class Meta:
+        ordering=["order"]
+    def __str__(self):
+        return f"{self.product.name} - image"
